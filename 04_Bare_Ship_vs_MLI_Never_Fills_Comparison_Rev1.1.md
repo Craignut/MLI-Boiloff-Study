@@ -1,0 +1,64 @@
+# The Never-Fills Study — Bare Ship (No MLI) vs. Foam-Only vs. 30-Layer MLI
+
+**Prepared for:** Craig Hoenderop (`Craig, engineer`)  
+**Date:** 13 December 2026 (Australia/Melbourne, AEDT)  
+**Revision:** Rev 1.1  
+*No item in this design is locked without Craig Hoenderop's explicit sign-off.*
+
+---
+
+## 1. Break-Even Transfer Rate (At or Below This Rate, the Tank NEVER Fills)
+*Inputs: Option A Rev 1.1 MLI passive boil-off **0.89 t/day** (76.0% LOX / 24.0% LCH4); capacities: **3,650 t** Super Heavy Booster Station (`PUBLISHED`), **1,600 t** Starship V3 Ship (`PUBLISHED`, 1,023 m³ LOX + 792 m³ LCH4 main tanks). Tanker payload benchmark: **100 t/flight** (`ASSUMED`).*
+
+| Component | Break-Even Mass Rate (`DERIVED`) | Break-Even Volume Rate (`DERIVED`) | Scenario A Burn ($45M/hit) | Scenario B Burn ($90M/hit) |
+| --- | --- | --- | --- | --- |
+| **LOX (1,141 kg/m³)** | **0.677 t/day** (676.7 kg/d) | **593.0 L/day** | $25,501 / day ($9.31M/yr) | $51,002 / day ($18.62M/yr) |
+| **LCH4 (422 kg/m³)** | **0.213 t/day** (213.3 kg/d) | **505.5 L/day** | $27,804 / day ($10.15M/yr) | $56,114 / day ($20.48M/yr) |
+| **Combined Methalox (with MLI)** | **0.890 t/day** *(1 × 100 t flt / 112.4 d)* | **1,098.6 L/day** | **$53,305 / day ($19.46M/yr)** | **$107,116 / day ($39.10M/yr)** |
+| *Contrast: Bare Stainless (no MLI)* | ***26.7–39.0 t/day*** *(1 × 100 t flt / 2.56–3.75 d)* | *~32,957–48,100 L/day* | *Never fills at 6-day cadence* | *Never fills at 6-day cadence* |
+
+---
+
+## 2. Bare Ship vs. Foam-Only vs. MLI — Boil-Off-to-Inflow Ratios (V3 Ship, 1,600 t)
+*Sources: `Starship_Boil-off_Hoenderop_Nov2026.pdf`, Coracle Research, and NASA SHIIVER (NTRS 20205008233 / 20260001336).*
+
+| Configuration | Boil-Off Rate (`DERIVED` / `PUBLISHED`) | Break-Even 100 t Cadence | Boil-Off / Inflow at 6-day (16.67 t/d) | Boil-Off / Inflow at 12-day (8.33 t/d) | Boil-Off / Inflow at 24-day (4.17 t/d) | Verdict at Realistic Cadence |
+| --- | --- | --- | --- | --- | --- | --- |
+| **30-Layer MLI (Rev 1.1 baseline)** | **0.89 t/day** (1,099 L/d) | Every **112.4 d** | **0.05×** | **0.11×** | **0.21×** | **Fills cleanly** |
+| **Foam-only / SOFI (5 cm + white)** *(NASA SHIIVER: 30–40 mW/m·K)* | **7.1 t/day** | Every **14.1 d** | **0.43×** | **0.85×** | **1.70×** | Marginal; **never fills** at 24 d |
+| **Bare Polished 304 Ship — NO MLI** *(Nov 2026 paper, 88 kW)* | **26.7 t/day** (32,957 L/d; 20.3 t LOX + 6.4 t LCH4) | Every **3.75 d** | **1.60×** *(1.07× even at 150 t/flt)* | **3.20×** | **6.41×** | **NEVER FILLS** |
+| **Bare Ship — Coracle Central / Aged 304** *(130 kW)* | **39.0 t/day** (2.4 %/d; empty 34–41 d) | Every **2.56 d** | **2.34×** *(1.56× even at 150 t/flt)* | **4.68×** | **9.36×** | **NEVER FILLS** |
+
+*(Bare Super Heavy 3,650 t depot without MLI loses **64 t/day** — break-even is a 100 t tanker every **1.56 days**, a **3.8×** boil-off-to-inflow failure at NASA's 6-day cadence.)*
+
+---
+
+## 3. Tanker Visits Required to Fill One Depot Unit & Depart Full (`DERIVED`)
+*100 t delivered per tanker visit (`ASSUMED`); discrete arrivals every 6 days (NASA target, OIG `IG-26-004`) or every 2 days (48-hr cadence). Boil-off accrues across the `N − 1` intervals between Visit 1 and Visit `N`.*
+
+### Starship V3 Ship Depot (1,600 t full — 1,023 m³ LOX + 792 m³ LCH4)
+| Case | 6-Day Cadence (NASA Target) | 2-Day Cadence (48-hr) |
+| --- | --- | --- |
+| **With MLI (0.89 t/day)** | **17 visits** · 96 d · 85 t boiled off | **17 visits** · 32 d · 28 t boiled off |
+| **Bare 304 — NO MLI (26.7 t/day)** | **NEVER FILLS** *(loses 160 t / 6 d)* | **34 visits** · 66 d · **1,762 t** boiled off |
+| **Bare Coracle / Aged 304 — NO MLI (39.0 t/day)** | **NEVER FILLS** *(loses 234 t / 6 d)* | **70 visits** · 138 d · **5,382 t** boiled off |
+
+### Super Heavy Booster Station (3,650 t full — Option A Rev 1.1)
+| Case | 6-Day Cadence (NASA Target) | 2-Day Cadence (48-hr) |
+| --- | --- | --- |
+| **With MLI (0.89 t/day)** | **39 visits** · 228 d · 203 t boiled off | **38 visits** · 74 d · 66 t boiled off |
+| **Bare 304 — NO MLI (26.7 t/day)** *(ship rate applied)* | **NEVER FILLS** *(loses 160 t / 6 d)* | **78 visits** · 154 d · **4,112 t** boiled off |
+| **Bare Coracle / Aged 304 — NO MLI (39.0 t/day)** | **NEVER FILLS** *(loses 234 t / 6 d)* | **163 visits** · 324 d · **12,636 t** boiled off |
+
+*(On a bare 3,650 t Super Heavy's own `64 t/day` bare boil-off, even a 2-day cadence NEVER FILLS — losing 128 t every 2 days against a 100 t delivery.)*
+
+---
+
+## 4. SpaceX Published Plan & NASA Marshall MLI Disclosure Check (`PUBLISHED`)
+- **SpaceX Technical Specifications & Jun 2026 Roadshow:** Silent on MLI, foam, sunshields, or tank insulation for the Starship tanker/depot.
+- **NASA Marshall Space Flight Center (22 Nov 2024):** Confirmed its HI-TTeMP thermal lab is testing *"current materials being designed for vehicles like SpaceX's orbital propellant storage depot and Starship HLS"* to insulate LOX and LCH4 — **material type (MLI vs. foam vs. coating) is not publicly disclosed**.
+- **NASA OIG `IG-26-004` (10 Mar 2026):** Outlines the >200-day LEO depot aggregation (>10 tankers, 6-day cadence target) and flags cryogenic fluid management as a top unverified risk, without naming MLI or foam.
+
+## Revision History
+- **Rev 1.0 (13 Dec 2026):** Initial MLI break-even and cadence fill-time table.
+- **Rev 1.1 (13 Dec 2026):** Extended with bare-ship (`26.7–39.0 t/day`), foam-only (`7.1 t/day`), discrete tanker-visit counts (`34–70` vs. `17`), and SpaceX/NASA Marshall disclosure check.
