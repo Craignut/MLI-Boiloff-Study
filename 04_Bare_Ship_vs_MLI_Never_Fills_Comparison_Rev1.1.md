@@ -1,14 +1,16 @@
 # The Never-Fills Study — Bare Ship (No MLI) vs. Foam-Only vs. 30-Layer MLI
 
+**Rev 1.2 (14 Dec 2026):** Ship Station load moved to the REPORTED Block 2 current baseline per Craig Hoenderop: 1,600 t → 1,500 t (1,170 t LOX + 330 t LCH4). The label next to that figure moved from PUBLISHED / V3 to REPORTED (Block 2). Booster Station 3,650 t unchanged. The 0.89 t/day rate on Ship rows was left unchanged.
+
 **Prepared for:** Craig Hoenderop (`Craig, engineer`)  
 **Date:** 13 December 2026 (Australia/Melbourne, AEDT)  
-**Revision:** Rev 1.1  
+**Revision:** Rev 1.2  
 *No item in this design is locked without Craig Hoenderop's explicit sign-off.*
 
 ---
 
 ## 1. Break-Even Transfer Rate (At or Below This Rate, the Tank NEVER Fills)
-*Inputs: Option A Rev 1.1 MLI passive boil-off **0.89 t/day** (76.0% LOX / 24.0% LCH4); capacities: **3,650 t** Super Heavy Booster Station (`PUBLISHED`), **1,600 t** Starship V3 Ship (`PUBLISHED`, 1,023 m³ LOX + 792 m³ LCH4 main tanks). Tanker payload benchmark: **100 t/flight** (`ASSUMED`).*
+*Inputs: Option A Rev 1.1 MLI passive boil-off **0.89 t/day** (76.0% LOX / 24.0% LCH4); capacities: **3,650 t** Super Heavy Booster Station (`PUBLISHED`), **1,500 t (1,170 t LOX + 330 t LCH4)** Starship Ship (`REPORTED` (Block 2), 1,023 m³ LOX + 792 m³ LCH4 main tanks). Tanker payload benchmark: **100 t/flight** (`ASSUMED`).*
 
 | Component | Break-Even Mass Rate (`DERIVED`) | Break-Even Volume Rate (`DERIVED`) | Scenario A Burn ($45M/hit) | Scenario B Burn ($90M/hit) |
 | --- | --- | --- | --- | --- |
@@ -19,7 +21,7 @@
 
 ---
 
-## 2. Bare Ship vs. Foam-Only vs. MLI — Boil-Off-to-Inflow Ratios (V3 Ship, 1,600 t)
+## 2. Bare Ship vs. Foam-Only vs. MLI — Boil-Off-to-Inflow Ratios (Ship, 1,500 t (1,170 t LOX + 330 t LCH4), REPORTED (Block 2))
 *Sources: `Starship_Boil-off_Hoenderop_Nov2026.pdf`, Coracle Research, and NASA SHIIVER (NTRS 20205008233 / 20260001336).*
 
 | Configuration | Boil-Off Rate (`DERIVED` / `PUBLISHED`) | Break-Even 100 t Cadence | Boil-Off / Inflow at 6-day (16.67 t/d) | Boil-Off / Inflow at 12-day (8.33 t/d) | Boil-Off / Inflow at 24-day (4.17 t/d) | Verdict at Realistic Cadence |
@@ -36,7 +38,7 @@
 ## 3. Tanker Visits Required to Fill One Depot Unit & Depart Full (`DERIVED`)
 *100 t delivered per tanker visit (`ASSUMED`); discrete arrivals every 6 days (NASA target, OIG `IG-26-004`) or every 2 days (48-hr cadence). Boil-off accrues across the `N − 1` intervals between Visit 1 and Visit `N`.*
 
-### Starship V3 Ship Depot (1,600 t full — 1,023 m³ LOX + 792 m³ LCH4)
+### Starship Ship Depot (1,500 t (1,170 t LOX + 330 t LCH4) full — REPORTED (Block 2); 1,023 m³ LOX + 792 m³ LCH4)
 | Case | 6-Day Cadence (NASA Target) | 2-Day Cadence (48-hr) |
 | --- | --- | --- |
 | **With MLI (0.89 t/day)** | **17 visits** · 96 d · 85 t boiled off | **17 visits** · 32 d · 28 t boiled off |
@@ -62,3 +64,4 @@
 ## Revision History
 - **Rev 1.0 (13 Dec 2026):** Initial MLI break-even and cadence fill-time table.
 - **Rev 1.1 (13 Dec 2026):** Extended with bare-ship (`26.7–39.0 t/day`), foam-only (`7.1 t/day`), discrete tanker-visit counts (`34–70` vs. `17`), and SpaceX/NASA Marshall disclosure check.
+- **Rev 1.2 (14 Dec 2026):** Ship Station load moved to the REPORTED Block 2 current baseline per Craig Hoenderop: 1,600 t → 1,500 t (1,170 t LOX + 330 t LCH4). The label next to that figure moved from PUBLISHED / V3 to REPORTED (Block 2). Booster Station 3,650 t unchanged. The 0.89 t/day rate on Ship rows was left unchanged.
