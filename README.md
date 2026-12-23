@@ -6,6 +6,8 @@
 
 *No item in this design is locked without Craig Hoenderop's explicit sign-off.*
 
+> **Active cryocooling / zero-boil-off:** This repository covers passive MLI boil-off costing only. For the Ship Station active cryocooling and zero-boil-off design (including the 1-month provisional cryocooler runtime baseline), see [Craignut/starship-station](https://github.com/Craignut/starship-station) ([Ship_Station_Paper_Draft_Rev1.2.md](https://github.com/Craignut/starship-station/blob/main/Ship_Station_Paper_Draft_Rev1.2.md)).
+
 ---
 
 ## Study Files
