@@ -2,7 +2,7 @@
 
 **Prepared for:** Craig Hoenderop  
 **Date:** 26 December 2026 (Australia/Sydney, AEDT)  
-**Revision:** Rev 1.1 (local draft, corrects Rev 1.0 of 13 December 2026)  
+**Revision:** Rev 1.1 (corrects Rev 1.0 of 13 December 2026)  
 *No item in this design is locked without Craig Hoenderop's explicit sign-off.*
 
 ---
@@ -43,4 +43,4 @@ Scenario A daily: **~~$53,305~~** → **$10,973**.
 
 ## Revision History
 - **Rev 1.0 (13 Dec 2026):** Exported 30-day monthly, calendar-month reconciliation, yearly, and 1-L/day sensitivity tables from the 13 Dec 2026 session.
-- **Rev 1.1 (26 Dec 2026, local draft):** Replaced the double-charged Ship-volume totals with the once-charged Booster Station basis. Scenario A ~~$53,305/day~~ → **$10,973/day**. Added Scenario C. Repriced the 1 litre per day sensitivity on the boil-off mix. Not published.
+- **Rev 1.1 (26 Dec 2026):** Replaced the double-charged Ship-volume totals with the once-charged Booster Station basis. Scenario A ~~$53,305/day~~ → **$10,973/day**. Added Scenario C. Repriced the 1 litre per day sensitivity on the boil-off mix.

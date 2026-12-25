@@ -2,7 +2,7 @@
 
 **Prepared for:** Craig Hoenderop  
 **Date:** 26 December 2026 (Australia/Sydney, AEDT)  
-**Revision:** Rev 1.3 (local draft, corrects Rev 1.2 of 24 December 2026)  
+**Revision:** Rev 1.3 (corrects Rev 1.2 of 24 December 2026)  
 *No item in this design is locked without Craig Hoenderop's explicit sign-off.*
 
 ---
@@ -59,4 +59,4 @@ Even *with* the 1.32 t 30-layer MLI blanket installed (and zero cryocoolers), re
 - **Rev 1.0 (13 Dec 2026):** Initial stacked costing table for 0.89 t/day passive boil-off.
 - **Rev 1.1 (13 Dec 2026):** Separated Scenario A and Scenario B side by side with no blended figures.
 - **Rev 1.2 (24 Dec 2026):** Added Scenario C (25-cycle reuse, $3.6M/hit hardware-only amortisation, excluding refurbishment and launch operations) side by side with Scenarios A and B.
-- **Rev 1.3 (26 Dec 2026, local draft):** Corrected the double charge and the Ship tank-volume denominator. Launch cost amortised once over the 3,650 t Booster Station load. Combined daily cost: Scenario A ~~$53,305~~ → **$10,973**; Scenario B ~~$107,116~~ → **$21,945**; Scenario C ~~$4,285~~ → **$878**. Not published.
+- **Rev 1.3 (26 Dec 2026):** Corrected the double charge and the Ship tank-volume denominator. Launch cost amortised once over the 3,650 t Booster Station load. Combined daily cost: Scenario A ~~$53,305~~ → **$10,973**; Scenario B ~~$107,116~~ → **$21,945**; Scenario C ~~$4,285~~ → **$878**.
